@@ -22,5 +22,5 @@ A lightweight, full-stack task management board built with React, Node.js, Expre
 - **Database**: SQLite, better-sqlite3
 - **Testing**: Jest, Supertest
 
-## Project Structure
+
 
