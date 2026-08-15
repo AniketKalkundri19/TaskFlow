@@ -1,7 +1,7 @@
 # TaskFlow
 
 A lightweight, full-stack task management board built with React, Node.js, Express, and SQLite. Similar to a minimal Trello, TaskFlow enables users to organize tasks across multiple columns with priorities and filtering.
-
+ 
 ## Features
 
 - **Relational database** with SQLite and foreign keys
@@ -398,6 +398,8 @@ Assignment submission. Use for learning purposes.
 
 **Last Updated**: August 15, 2026  
 **Status**: ✓ Complete - All core requirements met, all tests passing
-#   T a s k F l o w  
- #   T a s k F l o w  
+#   T a s k F l o w 
+ 
+ #   T a s k F l o w 
+ 
  
